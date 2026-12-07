@@ -4,7 +4,7 @@
   "pubDate": "2026-12-07",
   "weekStart": "2026-11-30",
   "weekEnd": "2026-12-06",
-  "description": "This week's roundup covers 14 headlines from BBC News, Al Jazeera, NPR, MarketWatch, IOL.",
+  "description": "This week's roundup covers 10 headlines from BBC News, Al Jazeera, Deutsche Welle, IOL.",
   "entries": [
     {
       "outlet": "BBC News",
@@ -29,66 +29,38 @@
     },
     {
       "outlet": "Al Jazeera",
+      "headline": "Mexico raises minimum wage by 10.5 percent for 2027",
+      "summary": "The increase continues a push to lift living standards despite concerns from businesses over rising labour costs.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
+      "category": "global-trade"
+    },
+    {
+      "outlet": "Al Jazeera",
       "headline": "Trial begins for US soldier in Maduro betting scandal",
       "summary": "Prosecutors allege insider trading, wire fraud, and misuse of classified data on Polymarket.",
       "url": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
       "category": "global-trade"
     },
     {
-      "outlet": "Al Jazeera",
-      "headline": "English football regulator opens suitability probe into Man City officials",
-      "summary": "IFR to investigate people named in independent commission's verdict ⁠finding City guilty ⁠of financial rule breaches.",
-      "url": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss",
-      "category": "global-trade"
-    },
-    {
-      "outlet": "Al Jazeera",
-      "headline": "Full verdict on Man City financial rule breaches: All you need to know",
-      "summary": "Independent commission releases 958-page full report into Manchester City's breaches of Premier League rules.",
-      "url": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss",
-      "category": "global-trade"
-    },
-    {
-      "outlet": "NPR",
-      "headline": "Tesla and SpaceX call off a merger — at least for now",
-      "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+      "outlet": "Deutsche Welle",
+      "headline": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
+      "summary": "A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-end deadline. Any deal is set to face fierce shareholder opposition and regulatory hurdles — and not just in the US.",
+      "url": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-bus-2091-rdf",
       "category": "mergers-and-acquisitions"
     },
     {
-      "outlet": "NPR",
-      "headline": "AI agents can save you money — but this is what you have to give up",
-      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "outlet": "Deutsche Welle",
+      "headline": "AI and economic stagnation reshape employment prospects for youths",
+      "summary": "As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.",
+      "url": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-bus-2091-rdf",
       "category": "ai"
     },
     {
-      "outlet": "NPR",
-      "headline": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
-      "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
-      "category": "markets"
-    },
-    {
-      "outlet": "MarketWatch",
-      "headline": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-      "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
-      "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "category": "mergers-and-acquisitions"
-    },
-    {
-      "outlet": "MarketWatch",
-      "headline": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-      "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
-      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-      "category": "ai"
-    },
-    {
-      "outlet": "MarketWatch",
-      "headline": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-      "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-      "category": "markets"
+      "outlet": "Deutsche Welle",
+      "headline": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+      "summary": "The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.",
+      "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-bus-2091-rdf",
+      "category": "economics"
     },
     {
       "outlet": "IOL",
