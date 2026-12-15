@@ -4,7 +4,7 @@
   "pubDate": "2026-12-15",
   "weekStart": "2026-12-08",
   "weekEnd": "2026-12-14",
-  "description": "This week's roundup covers 11 headlines from BBC News, Al Jazeera, Investing.com, IOL.",
+  "description": "This week's roundup covers 11 headlines from BBC News, MarketWatch, NPR, IOL, The Citizen.",
   "entries": [
     {
       "outlet": "BBC News",
@@ -15,9 +15,9 @@
     },
     {
       "outlet": "BBC News",
-      "headline": "Trade wars, real wars and the economics of the G20",
-      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+      "headline": "US signs trade deals with Vietnam and India at G20",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
       "category": "tariffs"
     },
     {
@@ -28,59 +28,59 @@
       "category": "ai"
     },
     {
-      "outlet": "Al Jazeera",
-      "headline": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-      "summary": "President Faye decrees Senegal's 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
-      "category": "economics"
-    },
-    {
-      "outlet": "Al Jazeera",
-      "headline": "Mexican influencer shot dead during livestream",
-      "summary": "Mexican influencer and business owner Carlos Aguilar, known as ‘El Soras’, was shot dead while livestreaming a promotion",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
-      "category": "global-trade"
-    },
-    {
-      "outlet": "Al Jazeera",
-      "headline": "US and India announce trade deal at G20 summit",
-      "summary": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.",
-      "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-      "category": "global-trade"
-    },
-    {
-      "outlet": "Investing.com",
-      "headline": "Trump signs trade deal with India, tariff details pending",
-      "summary": "A tariff story worth watching.",
-      "url": "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
-      "category": "tariffs"
-    },
-    {
-      "outlet": "Investing.com",
-      "headline": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
-      "summary": "An AI story worth watching.",
-      "url": "https://www.investing.com/news/economy-news/ai-reality-check-shifts-asia-2027-ipo-spotlight-to-safer-bets-5086105",
+      "outlet": "MarketWatch",
+      "headline": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
       "category": "ai"
     },
     {
-      "outlet": "Investing.com",
-      "headline": "China’s economy limps towards year-end as trade risks mount",
-      "summary": "An economic development worth tracking.",
-      "url": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103",
-      "category": "economics"
+      "outlet": "MarketWatch",
+      "headline": "Why this stock-market correction still hasn’t hit bottom",
+      "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
+      "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+      "category": "markets"
+    },
+    {
+      "outlet": "MarketWatch",
+      "headline": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+      "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+      "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+      "category": "markets"
+    },
+    {
+      "outlet": "NPR",
+      "headline": "Trump's Truth Social venture is merging with a nuclear fusion company",
+      "summary": "Trump Media is on the verge of merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – whether in Wall Street or in nuclear fusion – seem to understand.",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
+      "category": "mergers-and-acquisitions"
+    },
+    {
+      "outlet": "NPR",
+      "headline": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
+      "summary": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling.",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia",
+      "category": "ai"
+    },
+    {
+      "outlet": "NPR",
+      "headline": "How a company with ties to Donald Trump Jr received millions in federal money",
+      "summary": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
+      "category": "markets"
     },
     {
       "outlet": "IOL",
-      "headline": "New 2,394-hectare nature reserve declared near Bitterfontein",
-      "summary": "The declaration of Sewejaarskop Nature Reserve will help protect important ecosystems within the internationally recognised Succulent Karoo biodiversity hotspot.",
-      "url": "https://iol.co.za/capeargus/news/2026-12-14-new-2394-hectare-nature-reserve-declared-near-bitterfontein/",
+      "headline": "CoCT defends higher tariffs, rejects ‘money-making’ claims",
+      "summary": "City of Cape Town says higher Level 1 water tariffs are intended to curb consumption and protect supply, rejecting claims that the City is using restrictions to raise revenue.",
+      "url": "https://iol.co.za/capeargus/news/2026-12-15-coct-defends-higher-tariffs-rejects-money-making-claims/",
       "category": "south-africa"
     },
     {
-      "outlet": "IOL",
-      "headline": "Government collects R143.8bn from fuel levies as Godongwana rejects permanent relief",
-      "summary": "Finance Minister Enoch Godongwana says permanently cutting the general fuel levy would have long-term fiscal, social and environmental costs after government collected R143.8bn from fuel levies in 2025/26.",
-      "url": "https://iol.co.za/mercury/news/2026-12-14-government-collects-r1438bn-from-fuel-levies-as-godongwana-rejects-permanent-relief/",
+      "outlet": "The Citizen",
+      "headline": "Johannesburg Water joins revenue drive targeting half a billion in customer debt",
+      "summary": "Johannesburg residents and business owners owe the municipality roughly R78 billion in unpaid services.",
+      "url": "https://www.citizen.co.za/news/johannesburg-water-joins-revenue-drive-targeting-half-a-billion-in-customer-debt/",
       "category": "south-africa"
     }
   ]
