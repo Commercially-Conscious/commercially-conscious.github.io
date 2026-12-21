@@ -4,7 +4,7 @@
   "pubDate": "2026-12-21",
   "weekStart": "2026-12-14",
   "weekEnd": "2026-12-20",
-  "description": "This week's roundup covers 14 headlines from BBC News, Investing.com, The Guardian, NPR, IOL, The Citizen.",
+  "description": "This week's roundup covers 14 headlines from BBC News, MarketWatch, Investing.com, The Guardian, The Citizen.",
   "entries": [
     {
       "outlet": "BBC News",
@@ -28,30 +28,51 @@
       "category": "economics"
     },
     {
+      "outlet": "MarketWatch",
+      "headline": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+      "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "category": "ai"
+    },
+    {
+      "outlet": "MarketWatch",
+      "headline": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+      "summary": "Researchers found January’s release of Epstein documents triggered stock drops — and they wouldn’t be surprised to see more slides",
+      "url": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+      "category": "markets"
+    },
+    {
+      "outlet": "MarketWatch",
+      "headline": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+      "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
+      "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "category": "markets"
+    },
+    {
       "outlet": "Investing.com",
-      "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+      "headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
       "summary": "An AI story worth watching.",
-      "url": "https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-offscript-5098357",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
       "category": "ai"
     },
     {
       "outlet": "Investing.com",
-      "headline": "Carney faces climate backlash as he tries to protect Canada’s economy",
+      "headline": "TSX rises despite gold slump as investors await U.S. inflation data",
       "summary": "An economic development worth tracking.",
-      "url": "https://www.investing.com/news/economic-indicators/carney-faces-climate-backlash-as-he-tries-to-protect-canadas-economy-5097788",
+      "url": "https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383",
       "category": "economics"
     },
     {
       "outlet": "Investing.com",
-      "headline": "Viking Therapeutics plunges as AbbVie strikes obesity drug deal with Raynovent",
+      "headline": "Anglo American halts discharges from Los Bronces mine into Chile’s San Francisco estuary",
       "summary": "A markets move worth a closer look.",
-      "url": "https://www.investing.com/news/stock-market-news/viking-therapeutics-plunges-as-abbvie-strikes-obesity-drug-deal-with-raynovent-5098633",
+      "url": "https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599",
       "category": "markets"
     },
     {
       "outlet": "The Guardian",
       "headline": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
-      "summary": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco Business live – latest updates Imperial Brands has rejected a fourth takeover offer from its rivals Altria and Jap...",
+      "summary": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco Nils Pratley: Imperial Brands can afford to tell bidders to cough up a proper price or go away Imperial Brands has...",
       "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
       "category": "mergers-and-acquisitions"
     },
@@ -70,38 +91,17 @@
       "category": "ai"
     },
     {
-      "outlet": "NPR",
-      "headline": "Consumer expert Katie Thomas on what holiday spending says about the economy",
-      "summary": "NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
-      "category": "economics"
-    },
-    {
-      "outlet": "NPR",
-      "headline": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-      "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-      "category": "markets"
-    },
-    {
-      "outlet": "NPR",
-      "headline": "New York City Council passes rules restricting Amazon's use of third-party drivers",
-      "summary": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
-      "category": "markets"
-    },
-    {
-      "outlet": "IOL",
-      "headline": "Government threatens landlords with penalties and lease termination over unpaid municipal bills",
-      "summary": "Landlords who fail to pay municipal rates, electricity and water bills on properties leased to government could face financial penalties, withheld rental payments and possible lease termination. The Department of Publ...",
-      "url": "https://iol.co.za/thepost/news/2026-12-21-government-threatens-landlords-with-penalties-and-lease-termination-over-unpaid-municipal-bills/",
-      "category": "south-africa"
-    },
-    {
       "outlet": "The Citizen",
       "headline": "Higher earners shoulder ever-growing share of SA tax burden",
       "summary": "Sars's latest statistics also reveal the impact of two-pot withdrawals and the shrinking tax base as South Africans leave the country.",
       "url": "https://www.citizen.co.za/business/higher-earners-shoulder-ever-growing-share-of-sa-tax-burden/",
+      "category": "south-africa"
+    },
+    {
+      "outlet": "The Citizen",
+      "headline": "Laughter amid the drama: Five funny moments from the Madlanga commission [VIDEOS]",
+      "summary": "'The Citizen' looks back at five occasions when the serious business of the inquiry gave way to laughter in 2026.",
+      "url": "https://www.citizen.co.za/news/five-funny-moments-from-madlanga-commission/",
       "category": "south-africa"
     }
   ]
